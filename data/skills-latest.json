@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T10:35:52.928Z",
+  "generatedAt": "2026-12-07T11:47:28.016Z",
   "collection": {
     "trigger": "schedule",
-    "runId": "47639272822",
-    "runNumber": 18,
+    "runId": "47813520531",
+    "runNumber": 19,
     "runAttempt": 1,
     "actor": "yl00cn",
-    "eventSha": "15b7e7a7bc12dd64243c5062fefeeebaa65e3fe9",
+    "eventSha": "cdd40f5166f58a682a397ed4481ac27134986751",
     "ref": "refs/heads/main",
-    "headSha": "15b7e7a7bc12dd64243c5062fefeeebaa65e3fe9",
+    "headSha": "cdd40f5166f58a682a397ed4481ac27134986751",
     "headRef": "main"
   },
   "collectorStats": [
@@ -39,8 +39,8 @@
       "error": "https://www.agentskills.in/marketplace: 403 Forbidden"
     }
   ],
-  "count": 112,
-  "unrankedCount": 9,
+  "count": 105,
+  "unrankedCount": 16,
   "rankingRule": "Only rows with downloads, installs, or stars greater than 0 are ranked.",
   "skills": [
     {
@@ -54,10 +54,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 4694985,
-      "installs": 4694985,
+      "downloads": 4708434,
+      "installs": 4708434,
       "stars": 0,
-      "views": 4694985,
+      "views": 4708434,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -69,11 +69,11 @@
         }
       },
       "id": "skills-sh-find-skills-https://skills.sh/vercel-labs/skills/find-skills",
-      "createdAt": "2026-12-06T10:35:49.534Z",
-      "updatedAt": "2026-12-06T10:35:49.534Z",
+      "createdAt": "2026-12-07T11:47:24.638Z",
+      "updatedAt": "2026-12-07T11:47:24.638Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4747
+      "trendingScore": 4748
     },
     {
       "name": "agent-browser",
@@ -86,10 +86,10 @@
         "agent-browser"
       ],
       "category": "Browser Automation",
-      "downloads": 1884805,
-      "installs": 1884805,
+      "downloads": 1897889,
+      "installs": 1897889,
       "stars": 0,
-      "views": 1884805,
+      "views": 1897889,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -101,11 +101,11 @@
         }
       },
       "id": "skills-sh-agent-browser-https://skills.sh/vercel-labs/agent-browser/agent-browser",
-      "createdAt": "2026-12-06T10:35:49.546Z",
-      "updatedAt": "2026-12-06T10:35:49.546Z",
+      "createdAt": "2026-12-07T11:47:24.035Z",
+      "updatedAt": "2026-12-07T11:47:24.035Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4477
+      "trendingScore": 4479
     },
     {
       "name": "design-mobile-apps",
@@ -118,10 +118,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1843418,
-      "installs": 1843418,
+      "downloads": 1860179,
+      "installs": 1860179,
       "stars": 0,
-      "views": 1843418,
+      "views": 1860179,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -133,11 +133,11 @@
         }
       },
       "id": "skills-sh-design-mobile-apps-https://skills.sh/designed-by-ai/skills/design-mobile-apps",
-      "createdAt": "2026-12-06T10:35:48.647Z",
-      "updatedAt": "2026-12-06T10:35:48.647Z",
+      "createdAt": "2026-12-07T11:47:23.727Z",
+      "updatedAt": "2026-12-07T11:47:23.727Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4471
+      "trendingScore": 4473
     },
     {
       "name": "hyperframes",
@@ -150,10 +150,10 @@
         "hyperframes"
       ],
       "category": "Coding",
-      "downloads": 1811641,
-      "installs": 1811641,
+      "downloads": 1823014,
+      "installs": 1823014,
       "stars": 0,
-      "views": 1811641,
+      "views": 1823014,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -165,11 +165,11 @@
         }
       },
       "id": "skills-sh-hyperframes-https://skills.sh/heygen-com/hyperframes/hyperframes",
-      "createdAt": "2026-12-06T10:35:49.527Z",
-      "updatedAt": "2026-12-06T10:35:49.527Z",
+      "createdAt": "2026-12-07T11:47:24.647Z",
+      "updatedAt": "2026-12-07T11:47:24.647Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4465
+      "trendingScore": 4467
     },
     {
       "name": "reddit-automation",
@@ -182,10 +182,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1694946,
-      "installs": 1694946,
+      "downloads": 1711892,
+      "installs": 1711892,
       "stars": 0,
-      "views": 1694946,
+      "views": 1711892,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -197,11 +197,11 @@
         }
       },
       "id": "skills-sh-reddit-automation-https://skills.sh/flowkit-labs/skills/reddit-automation",
-      "createdAt": "2026-12-06T10:35:49.533Z",
-      "updatedAt": "2026-12-06T10:35:49.533Z",
+      "createdAt": "2026-12-07T11:47:24.641Z",
+      "updatedAt": "2026-12-07T11:47:24.641Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4446
+      "trendingScore": 4449
     },
     {
       "name": "grill-me",
@@ -214,10 +214,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1669801,
-      "installs": 1669801,
+      "downloads": 1674873,
+      "installs": 1674873,
       "stars": 0,
-      "views": 1669801,
+      "views": 1674873,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -229,11 +229,11 @@
         }
       },
       "id": "skills-sh-grill-me-https://skills.sh/mattpocock/skills/grill-me",
-      "createdAt": "2026-12-06T10:35:49.711Z",
-      "updatedAt": "2026-12-06T10:35:49.711Z",
+      "createdAt": "2026-12-07T11:47:24.665Z",
+      "updatedAt": "2026-12-07T11:47:24.665Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4441
+      "trendingScore": 4442
     },
     {
       "name": "grill-with-docs",
@@ -246,10 +246,10 @@
         "skills"
       ],
       "category": "Research",
-      "downloads": 1420379,
-      "installs": 1420379,
+      "downloads": 1424043,
+      "installs": 1424043,
       "stars": 0,
-      "views": 1420379,
+      "views": 1424043,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -261,8 +261,8 @@
         }
       },
       "id": "skills-sh-grill-with-docs-https://skills.sh/mattpocock/skills/grill-with-docs",
-      "createdAt": "2026-12-06T10:35:49.855Z",
-      "updatedAt": "2026-12-06T10:35:49.855Z",
+      "createdAt": "2026-12-07T11:47:24.839Z",
+      "updatedAt": "2026-12-07T11:47:24.839Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 4394
@@ -278,10 +278,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1350095,
-      "installs": 1350095,
+      "downloads": 1353815,
+      "installs": 1353815,
       "stars": 0,
-      "views": 1350095,
+      "views": 1353815,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -293,8 +293,8 @@
         }
       },
       "id": "skills-sh-improve-codebase-architecture-https://skills.sh/mattpocock/skills/improve-codebase-architecture",
-      "createdAt": "2026-12-06T10:35:49.243Z",
-      "updatedAt": "2026-12-06T10:35:49.243Z",
+      "createdAt": "2026-12-07T11:47:24.861Z",
+      "updatedAt": "2026-12-07T11:47:24.861Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 4379
@@ -310,10 +310,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1230771,
-      "installs": 1230771,
+      "downloads": 1235948,
+      "installs": 1235948,
       "stars": 0,
-      "views": 1230771,
+      "views": 1235948,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -325,11 +325,11 @@
         }
       },
       "id": "skills-sh-grilling-https://skills.sh/mattpocock/skills/grilling",
-      "createdAt": "2026-12-06T10:35:49.753Z",
-      "updatedAt": "2026-12-06T10:35:49.753Z",
+      "createdAt": "2026-12-07T11:47:24.724Z",
+      "updatedAt": "2026-12-07T11:47:24.724Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4351
+      "trendingScore": 4353
     },
     {
       "name": "frontend-design",
@@ -342,10 +342,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1215032,
-      "installs": 1215032,
+      "downloads": 1219495,
+      "installs": 1219495,
       "stars": 0,
-      "views": 1215032,
+      "views": 1219495,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -357,11 +357,43 @@
         }
       },
       "id": "skills-sh-frontend-design-https://skills.sh/anthropics/skills/frontend-design",
-      "createdAt": "2026-12-06T10:35:49.752Z",
-      "updatedAt": "2026-12-06T10:35:49.752Z",
+      "createdAt": "2026-12-07T11:47:24.680Z",
+      "updatedAt": "2026-12-07T11:47:24.680Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4348
+      "trendingScore": 4349
+    },
+    {
+      "name": "triage",
+      "description": "Real Skills.sh listing at /mattpocock/skills/triage. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/mattpocock/skills/triage",
+      "tags": [
+        "skills.sh",
+        "mattpocock",
+        "skills"
+      ],
+      "category": "Coding",
+      "downloads": 1151474,
+      "installs": 1151474,
+      "stars": 0,
+      "views": 1151474,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/mattpocock/skills/triage"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/mattpocock/skills/triage"
+        }
+      },
+      "id": "skills-sh-triage-https://skills.sh/mattpocock/skills/triage",
+      "createdAt": "2026-12-07T11:47:24.862Z",
+      "updatedAt": "2026-12-07T11:47:24.862Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 4332
     },
     {
       "name": "ai-video-generation",
@@ -374,10 +406,10 @@
         "superpowers"
       ],
       "category": "Coding",
-      "downloads": 1127621,
-      "installs": 1127621,
+      "downloads": 1132589,
+      "installs": 1132589,
       "stars": 0,
-      "views": 1127621,
+      "views": 1132589,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -389,11 +421,11 @@
         }
       },
       "id": "skills-sh-ai-video-generation-https://skills.sh/101-skills/superpowers/ai-video-generation",
-      "createdAt": "2026-12-06T10:35:49.677Z",
-      "updatedAt": "2026-12-06T10:35:49.677Z",
+      "createdAt": "2026-12-07T11:47:24.736Z",
+      "updatedAt": "2026-12-07T11:47:24.736Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4325
+      "trendingScore": 4327
     },
     {
       "name": "domain-modeling",
@@ -406,10 +438,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1075890,
-      "installs": 1075890,
+      "downloads": 1079948,
+      "installs": 1079948,
       "stars": 0,
-      "views": 1075890,
+      "views": 1079948,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -421,11 +453,11 @@
         }
       },
       "id": "skills-sh-domain-modeling-https://skills.sh/mattpocock/skills/domain-modeling",
-      "createdAt": "2026-12-06T10:35:49.822Z",
-      "updatedAt": "2026-12-06T10:35:49.822Z",
+      "createdAt": "2026-12-07T11:47:24.725Z",
+      "updatedAt": "2026-12-07T11:47:24.725Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4312
+      "trendingScore": 4313
     },
     {
       "name": "codebase-design",
@@ -438,10 +470,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1039944,
-      "installs": 1039944,
+      "downloads": 1043679,
+      "installs": 1043679,
       "stars": 0,
-      "views": 1039944,
+      "views": 1043679,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -453,11 +485,11 @@
         }
       },
       "id": "skills-sh-codebase-design-https://skills.sh/mattpocock/skills/codebase-design",
-      "createdAt": "2026-12-06T10:35:49.829Z",
-      "updatedAt": "2026-12-06T10:35:49.829Z",
+      "createdAt": "2026-12-07T11:47:24.801Z",
+      "updatedAt": "2026-12-07T11:47:24.801Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4302
+      "trendingScore": 4303
     },
     {
       "name": "remotion-best-practices",
@@ -470,10 +502,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 1012702,
-      "installs": 1012702,
+      "downloads": 1021716,
+      "installs": 1021716,
       "stars": 0,
-      "views": 1012702,
+      "views": 1021716,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -485,11 +517,11 @@
         }
       },
       "id": "skills-sh-remotion-best-practices-https://skills.sh/remotion-dev/skills/remotion-best-practices",
-      "createdAt": "2026-12-06T10:35:49.673Z",
-      "updatedAt": "2026-12-06T10:35:49.673Z",
+      "createdAt": "2026-12-07T11:47:24.655Z",
+      "updatedAt": "2026-12-07T11:47:24.655Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4294
+      "trendingScore": 4296
     },
     {
       "name": "vercel-react-best-practices",
@@ -502,10 +534,10 @@
         "agent-skills"
       ],
       "category": "Agent Workflow",
-      "downloads": 964308,
-      "installs": 964308,
+      "downloads": 966950,
+      "installs": 966950,
       "stars": 0,
-      "views": 964308,
+      "views": 966950,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -517,11 +549,11 @@
         }
       },
       "id": "skills-sh-vercel-react-best-practices-https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
-      "createdAt": "2026-12-06T10:35:49.913Z",
-      "updatedAt": "2026-12-06T10:35:49.913Z",
+      "createdAt": "2026-12-07T11:47:25.181Z",
+      "updatedAt": "2026-12-07T11:47:25.181Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4279
+      "trendingScore": 4280
     },
     {
       "name": "web-design-guidelines",
@@ -534,10 +566,10 @@
         "agent-skills"
       ],
       "category": "Agent Workflow",
-      "downloads": 948850,
-      "installs": 948850,
+      "downloads": 952445,
+      "installs": 952445,
       "stars": 0,
-      "views": 948850,
+      "views": 952445,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -549,43 +581,11 @@
         }
       },
       "id": "skills-sh-web-design-guidelines-https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
-      "createdAt": "2026-12-06T10:35:49.808Z",
-      "updatedAt": "2026-12-06T10:35:49.808Z",
+      "createdAt": "2026-12-07T11:47:24.838Z",
+      "updatedAt": "2026-12-07T11:47:24.838Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4274
-    },
-    {
-      "name": "implement",
-      "description": "Real Skills.sh listing at /mattpocock/skills/implement. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/mattpocock/skills/implement",
-      "tags": [
-        "skills.sh",
-        "mattpocock",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 943180,
-      "installs": 943180,
-      "stars": 0,
-      "views": 943180,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/mattpocock/skills/implement"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/mattpocock/skills/implement"
-        }
-      },
-      "id": "skills-sh-implement-https://skills.sh/mattpocock/skills/implement",
-      "createdAt": "2026-12-06T10:35:49.332Z",
-      "updatedAt": "2026-12-06T10:35:49.332Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4273
+      "trendingScore": 4276
     },
     {
       "name": "ai-image-generation",
@@ -598,10 +598,10 @@
         "superpowers"
       ],
       "category": "Coding",
-      "downloads": 928778,
-      "installs": 928778,
+      "downloads": 931492,
+      "installs": 931492,
       "stars": 0,
-      "views": 928778,
+      "views": 931492,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -613,11 +613,11 @@
         }
       },
       "id": "skills-sh-ai-image-generation-https://skills.sh/skills-shell/superpowers/ai-image-generation",
-      "createdAt": "2026-12-06T10:35:49.829Z",
-      "updatedAt": "2026-12-06T10:35:49.829Z",
+      "createdAt": "2026-12-07T11:47:25.170Z",
+      "updatedAt": "2026-12-07T11:47:25.170Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4268
+      "trendingScore": 4269
     },
     {
       "name": "ai-avatar-video",
@@ -630,10 +630,10 @@
         "superpowers"
       ],
       "category": "Coding",
-      "downloads": 916298,
-      "installs": 916298,
+      "downloads": 925327,
+      "installs": 925327,
       "stars": 0,
-      "views": 916298,
+      "views": 925327,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -645,139 +645,43 @@
         }
       },
       "id": "skills-sh-ai-avatar-video-https://skills.sh/qu-skills/superpowers/ai-avatar-video",
-      "createdAt": "2026-12-06T10:35:49.540Z",
-      "updatedAt": "2026-12-06T10:35:49.540Z",
+      "createdAt": "2026-12-07T11:47:24.683Z",
+      "updatedAt": "2026-12-07T11:47:24.683Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4264
+      "trendingScore": 4267
     },
     {
-      "name": "wayfinder",
-      "description": "Real Skills.sh listing at /mattpocock/skills/wayfinder. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "name": "ask-matt",
+      "description": "Real Skills.sh listing at /mattpocock/skills/ask-matt. Installs are parsed from the page's public schema.org InstallAction metadata.",
       "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/mattpocock/skills/wayfinder",
+      "sourceUrl": "https://skills.sh/mattpocock/skills/ask-matt",
       "tags": [
         "skills.sh",
         "mattpocock",
         "skills"
       ],
       "category": "Coding",
-      "downloads": 885822,
-      "installs": 885822,
+      "downloads": 924189,
+      "installs": 924189,
       "stars": 0,
-      "views": 885822,
+      "views": 924189,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/mattpocock/skills/wayfinder"
+          "url": "https://skills.sh/mattpocock/skills/ask-matt"
         },
         "downloads": {
           "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/mattpocock/skills/wayfinder"
+          "url": "https://skills.sh/mattpocock/skills/ask-matt"
         }
       },
-      "id": "skills-sh-wayfinder-https://skills.sh/mattpocock/skills/wayfinder",
-      "createdAt": "2026-12-06T10:35:49.879Z",
-      "updatedAt": "2026-12-06T10:35:49.879Z",
+      "id": "skills-sh-ask-matt-https://skills.sh/mattpocock/skills/ask-matt",
+      "createdAt": "2026-12-07T11:47:24.869Z",
+      "updatedAt": "2026-12-07T11:47:24.869Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4254
-    },
-    {
-      "name": "ai-image-generation",
-      "description": "Real Skills.sh listing at /gencraft-labs/skills/ai-image-generation. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/gencraft-labs/skills/ai-image-generation",
-      "tags": [
-        "skills.sh",
-        "gencraft-labs",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 873033,
-      "installs": 873033,
-      "stars": 0,
-      "views": 873033,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/gencraft-labs/skills/ai-image-generation"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/gencraft-labs/skills/ai-image-generation"
-        }
-      },
-      "id": "skills-sh-ai-image-generation-https://skills.sh/gencraft-labs/skills/ai-image-generation",
-      "createdAt": "2026-12-06T10:35:48.707Z",
-      "updatedAt": "2026-12-06T10:35:48.707Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4250
-    },
-    {
-      "name": "ai-video-generation",
-      "description": "Real Skills.sh listing at /gencraft-labs/skills/ai-video-generation. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/gencraft-labs/skills/ai-video-generation",
-      "tags": [
-        "skills.sh",
-        "gencraft-labs",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 872003,
-      "installs": 872003,
-      "stars": 0,
-      "views": 872003,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/gencraft-labs/skills/ai-video-generation"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/gencraft-labs/skills/ai-video-generation"
-        }
-      },
-      "id": "skills-sh-ai-video-generation-https://skills.sh/gencraft-labs/skills/ai-video-generation",
-      "createdAt": "2026-12-06T10:35:49.453Z",
-      "updatedAt": "2026-12-06T10:35:49.453Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4250
-    },
-    {
-      "name": "video-edit",
-      "description": "Real Skills.sh listing at /gencraft-labs/skills/video-edit. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/gencraft-labs/skills/video-edit",
-      "tags": [
-        "skills.sh",
-        "gencraft-labs",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 874133,
-      "installs": 874133,
-      "stars": 0,
-      "views": 874133,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/gencraft-labs/skills/video-edit"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/gencraft-labs/skills/video-edit"
-        }
-      },
-      "id": "skills-sh-video-edit-https://skills.sh/gencraft-labs/skills/video-edit",
-      "createdAt": "2026-12-06T10:35:49.524Z",
-      "updatedAt": "2026-12-06T10:35:49.524Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4250
+      "trendingScore": 4267
     },
     {
       "name": "ai-music",
@@ -790,10 +694,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 872945,
-      "installs": 872945,
+      "downloads": 889965,
+      "installs": 889965,
       "stars": 0,
-      "views": 872945,
+      "views": 889965,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -805,43 +709,43 @@
         }
       },
       "id": "skills-sh-ai-music-https://skills.sh/gencraft-labs/skills/ai-music",
-      "createdAt": "2026-12-06T10:35:48.869Z",
-      "updatedAt": "2026-12-06T10:35:48.869Z",
+      "createdAt": "2026-12-07T11:47:24.616Z",
+      "updatedAt": "2026-12-07T11:47:24.616Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4250
+      "trendingScore": 4256
     },
     {
-      "name": "image-to-video",
-      "description": "Real Skills.sh listing at /gencraft-labs/skills/image-to-video. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "name": "ai-image-generation",
+      "description": "Real Skills.sh listing at /gencraft-labs/skills/ai-image-generation. Installs are parsed from the page's public schema.org InstallAction metadata.",
       "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/gencraft-labs/skills/image-to-video",
+      "sourceUrl": "https://skills.sh/gencraft-labs/skills/ai-image-generation",
       "tags": [
         "skills.sh",
         "gencraft-labs",
         "skills"
       ],
       "category": "Coding",
-      "downloads": 870789,
-      "installs": 870789,
+      "downloads": 888271,
+      "installs": 888271,
       "stars": 0,
-      "views": 870789,
+      "views": 888271,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/gencraft-labs/skills/image-to-video"
+          "url": "https://skills.sh/gencraft-labs/skills/ai-image-generation"
         },
         "downloads": {
           "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/gencraft-labs/skills/image-to-video"
+          "url": "https://skills.sh/gencraft-labs/skills/ai-image-generation"
         }
       },
-      "id": "skills-sh-image-to-video-https://skills.sh/gencraft-labs/skills/image-to-video",
-      "createdAt": "2026-12-06T10:35:48.775Z",
-      "updatedAt": "2026-12-06T10:35:48.775Z",
+      "id": "skills-sh-ai-image-generation-https://skills.sh/gencraft-labs/skills/ai-image-generation",
+      "createdAt": "2026-12-07T11:47:23.908Z",
+      "updatedAt": "2026-12-07T11:47:23.908Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4249
+      "trendingScore": 4255
     },
     {
       "name": "design-taste-frontend",
@@ -854,10 +758,10 @@
         "taste-skill"
       ],
       "category": "Coding",
-      "downloads": 869883,
-      "installs": 869883,
+      "downloads": 874060,
+      "installs": 874060,
       "stars": 0,
-      "views": 869883,
+      "views": 874060,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -869,11 +773,43 @@
         }
       },
       "id": "skills-sh-design-taste-frontend-https://skills.sh/leonxlnx/taste-skill/design-taste-frontend",
-      "createdAt": "2026-12-06T10:35:49.818Z",
-      "updatedAt": "2026-12-06T10:35:49.818Z",
+      "createdAt": "2026-12-07T11:47:24.727Z",
+      "updatedAt": "2026-12-07T11:47:24.727Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4249
+      "trendingScore": 4250
+    },
+    {
+      "name": "azure-ai",
+      "description": "Real Skills.sh listing at /microsoft/azure-skills/azure-ai. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/microsoft/azure-skills/azure-ai",
+      "tags": [
+        "skills.sh",
+        "microsoft",
+        "azure-skills"
+      ],
+      "category": "Coding",
+      "downloads": 818237,
+      "installs": 818237,
+      "stars": 0,
+      "views": 818237,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/microsoft/azure-skills/azure-ai"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/microsoft/azure-skills/azure-ai"
+        }
+      },
+      "id": "skills-sh-azure-ai-https://skills.sh/microsoft/azure-skills/azure-ai",
+      "createdAt": "2026-12-07T11:47:25.263Z",
+      "updatedAt": "2026-12-07T11:47:25.263Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 4231
     },
     {
       "name": "remotion-to-hyperframes",
@@ -886,10 +822,10 @@
         "hyperframes"
       ],
       "category": "Coding",
-      "downloads": 725202,
-      "installs": 725202,
+      "downloads": 729465,
+      "installs": 729465,
       "stars": 0,
-      "views": 725202,
+      "views": 729465,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -901,75 +837,107 @@
         }
       },
       "id": "skills-sh-remotion-to-hyperframes-https://skills.sh/heygen-com/hyperframes/remotion-to-hyperframes",
-      "createdAt": "2026-12-06T10:35:49.056Z",
-      "updatedAt": "2026-12-06T10:35:49.056Z",
+      "createdAt": "2026-12-07T11:47:24.238Z",
+      "updatedAt": "2026-12-07T11:47:24.238Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4195
+      "trendingScore": 4197
     },
     {
-      "name": "ai-image-generation",
-      "description": "Real Skills.sh listing at /bankai-skills/superpowers/ai-image-generation. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "name": "wizard",
+      "description": "Real Skills.sh listing at /mattpocock/skills/wizard. Installs are parsed from the page's public schema.org InstallAction metadata.",
       "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/bankai-skills/superpowers/ai-image-generation",
+      "sourceUrl": "https://skills.sh/mattpocock/skills/wizard",
+      "tags": [
+        "skills.sh",
+        "mattpocock",
+        "skills"
+      ],
+      "category": "Coding",
+      "downloads": 704819,
+      "installs": 704819,
+      "stars": 0,
+      "views": 704819,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/mattpocock/skills/wizard"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/mattpocock/skills/wizard"
+        }
+      },
+      "id": "skills-sh-wizard-https://skills.sh/mattpocock/skills/wizard",
+      "createdAt": "2026-12-07T11:47:25.090Z",
+      "updatedAt": "2026-12-07T11:47:25.090Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 4187
+    },
+    {
+      "name": "twitter-automation",
+      "description": "Real Skills.sh listing at /bankai-skills/superpowers/twitter-automation. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/bankai-skills/superpowers/twitter-automation",
       "tags": [
         "skills.sh",
         "bankai-skills",
         "superpowers"
       ],
       "category": "Coding",
-      "downloads": 689246,
-      "installs": 689246,
+      "downloads": 691941,
+      "installs": 691941,
       "stars": 0,
-      "views": 689246,
+      "views": 691941,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/bankai-skills/superpowers/ai-image-generation"
+          "url": "https://skills.sh/bankai-skills/superpowers/twitter-automation"
         },
         "downloads": {
           "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/bankai-skills/superpowers/ai-image-generation"
+          "url": "https://skills.sh/bankai-skills/superpowers/twitter-automation"
         }
       },
-      "id": "skills-sh-ai-image-generation-https://skills.sh/bankai-skills/superpowers/ai-image-generation",
-      "createdAt": "2026-12-06T10:35:49.815Z",
-      "updatedAt": "2026-12-06T10:35:49.815Z",
+      "id": "skills-sh-twitter-automation-https://skills.sh/bankai-skills/superpowers/twitter-automation",
+      "createdAt": "2026-12-07T11:47:25.136Z",
+      "updatedAt": "2026-12-07T11:47:25.136Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4180
+      "trendingScore": 4181
     },
     {
-      "name": "ai-image-generation",
-      "description": "Real Skills.sh listing at /its-a-skill-issue/superpowers/ai-image-generation. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "name": "twitter-automation",
+      "description": "Real Skills.sh listing at /its-a-skill-issue/superpowers/twitter-automation. Installs are parsed from the page's public schema.org InstallAction metadata.",
       "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/its-a-skill-issue/superpowers/ai-image-generation",
+      "sourceUrl": "https://skills.sh/its-a-skill-issue/superpowers/twitter-automation",
       "tags": [
         "skills.sh",
         "its-a-skill-issue",
         "superpowers"
       ],
       "category": "Coding",
-      "downloads": 653116,
-      "installs": 653116,
+      "downloads": 655442,
+      "installs": 655442,
       "stars": 0,
-      "views": 653116,
+      "views": 655442,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/its-a-skill-issue/superpowers/ai-image-generation"
+          "url": "https://skills.sh/its-a-skill-issue/superpowers/twitter-automation"
         },
         "downloads": {
           "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/its-a-skill-issue/superpowers/ai-image-generation"
+          "url": "https://skills.sh/its-a-skill-issue/superpowers/twitter-automation"
         }
       },
-      "id": "skills-sh-ai-image-generation-https://skills.sh/its-a-skill-issue/superpowers/ai-image-generation",
-      "createdAt": "2026-12-06T10:35:49.904Z",
-      "updatedAt": "2026-12-06T10:35:49.904Z",
+      "id": "skills-sh-twitter-automation-https://skills.sh/its-a-skill-issue/superpowers/twitter-automation",
+      "createdAt": "2026-12-07T11:47:25.182Z",
+      "updatedAt": "2026-12-07T11:47:25.182Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4164
+      "trendingScore": 4165
     },
     {
       "name": "to-questionnaire",
@@ -982,10 +950,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 649150,
-      "installs": 649150,
+      "downloads": 652070,
+      "installs": 652070,
       "stars": 0,
-      "views": 649150,
+      "views": 652070,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -997,11 +965,43 @@
         }
       },
       "id": "skills-sh-to-questionnaire-https://skills.sh/mattpocock/skills/to-questionnaire",
-      "createdAt": "2026-12-06T10:35:49.385Z",
-      "updatedAt": "2026-12-06T10:35:49.385Z",
+      "createdAt": "2026-12-07T11:47:25.128Z",
+      "updatedAt": "2026-12-07T11:47:25.128Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4162
+      "trendingScore": 4164
+    },
+    {
+      "name": "writing-for-agents",
+      "description": "Real Skills.sh listing at /mattpocock/skills/writing-for-agents. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/mattpocock/skills/writing-for-agents",
+      "tags": [
+        "skills.sh",
+        "mattpocock",
+        "skills"
+      ],
+      "category": "Agent Workflow",
+      "downloads": 640519,
+      "installs": 640519,
+      "stars": 0,
+      "views": 640519,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/mattpocock/skills/writing-for-agents"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/mattpocock/skills/writing-for-agents"
+        }
+      },
+      "id": "skills-sh-writing-for-agents-https://skills.sh/mattpocock/skills/writing-for-agents",
+      "createdAt": "2026-12-07T11:47:24.380Z",
+      "updatedAt": "2026-12-07T11:47:24.380Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 4158
     },
     {
       "name": "slideshow",
@@ -1014,10 +1014,10 @@
         "hyperframes"
       ],
       "category": "Coding",
-      "downloads": 629230,
-      "installs": 629230,
+      "downloads": 633172,
+      "installs": 633172,
       "stars": 0,
-      "views": 629230,
+      "views": 633172,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1029,11 +1029,11 @@
         }
       },
       "id": "skills-sh-slideshow-https://skills.sh/heygen-com/hyperframes/slideshow",
-      "createdAt": "2026-12-06T10:35:49.761Z",
-      "updatedAt": "2026-12-06T10:35:49.761Z",
+      "createdAt": "2026-12-07T11:47:24.792Z",
+      "updatedAt": "2026-12-07T11:47:24.792Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4153
+      "trendingScore": 4155
     },
     {
       "name": "git-guardrails-claude-code",
@@ -1046,10 +1046,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 609679,
-      "installs": 609679,
+      "downloads": 611724,
+      "installs": 611724,
       "stars": 0,
-      "views": 609679,
+      "views": 611724,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1061,11 +1061,43 @@
         }
       },
       "id": "skills-sh-git-guardrails-claude-code-https://skills.sh/mattpocock/skills/git-guardrails-claude-code",
-      "createdAt": "2026-12-06T10:35:49.926Z",
-      "updatedAt": "2026-12-06T10:35:49.926Z",
+      "createdAt": "2026-12-07T11:47:24.699Z",
+      "updatedAt": "2026-12-07T11:47:24.699Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4144
+      "trendingScore": 4145
+    },
+    {
+      "name": "wait-what",
+      "description": "Real Skills.sh listing at /mattpocock/skills/wait-what. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/mattpocock/skills/wait-what",
+      "tags": [
+        "skills.sh",
+        "mattpocock",
+        "skills"
+      ],
+      "category": "Coding",
+      "downloads": 602478,
+      "installs": 602478,
+      "stars": 0,
+      "views": 602478,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/mattpocock/skills/wait-what"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/mattpocock/skills/wait-what"
+        }
+      },
+      "id": "skills-sh-wait-what-https://skills.sh/mattpocock/skills/wait-what",
+      "createdAt": "2026-12-07T11:47:25.092Z",
+      "updatedAt": "2026-12-07T11:47:25.092Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 4140
     },
     {
       "name": "setup-pre-commit",
@@ -1078,10 +1110,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 598823,
-      "installs": 598823,
+      "downloads": 600859,
+      "installs": 600859,
       "stars": 0,
-      "views": 598823,
+      "views": 600859,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1093,43 +1125,11 @@
         }
       },
       "id": "skills-sh-setup-pre-commit-https://skills.sh/mattpocock/skills/setup-pre-commit",
-      "createdAt": "2026-12-06T10:35:49.933Z",
-      "updatedAt": "2026-12-06T10:35:49.933Z",
+      "createdAt": "2026-12-07T11:47:25.246Z",
+      "updatedAt": "2026-12-07T11:47:25.246Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4139
-    },
-    {
-      "name": "figma",
-      "description": "Real Skills.sh listing at /heygen-com/hyperframes/figma. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/heygen-com/hyperframes/figma",
-      "tags": [
-        "skills.sh",
-        "heygen-com",
-        "hyperframes"
-      ],
-      "category": "Coding",
-      "downloads": 538927,
-      "installs": 538927,
-      "stars": 0,
-      "views": 538927,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/heygen-com/hyperframes/figma"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/heygen-com/hyperframes/figma"
-        }
-      },
-      "id": "skills-sh-figma-https://skills.sh/heygen-com/hyperframes/figma",
-      "createdAt": "2026-12-06T10:35:49.748Z",
-      "updatedAt": "2026-12-06T10:35:49.748Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4107
+      "trendingScore": 4140
     },
     {
       "name": "ai-video-generation",
@@ -1142,10 +1142,10 @@
         "superpowers"
       ],
       "category": "Coding",
-      "downloads": 535263,
-      "installs": 535263,
+      "downloads": 568658,
+      "installs": 568658,
       "stars": 0,
-      "views": 535263,
+      "views": 568658,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1157,11 +1157,43 @@
         }
       },
       "id": "skills-sh-ai-video-generation-https://skills.sh/beltsh/superpowers/ai-video-generation",
-      "createdAt": "2026-12-06T10:35:49.462Z",
-      "updatedAt": "2026-12-06T10:35:49.462Z",
+      "createdAt": "2026-12-07T11:47:24.702Z",
+      "updatedAt": "2026-12-07T11:47:24.702Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4105
+      "trendingScore": 4123
+    },
+    {
+      "name": "figma",
+      "description": "Real Skills.sh listing at /heygen-com/hyperframes/figma. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/heygen-com/hyperframes/figma",
+      "tags": [
+        "skills.sh",
+        "heygen-com",
+        "hyperframes"
+      ],
+      "category": "Coding",
+      "downloads": 542756,
+      "installs": 542756,
+      "stars": 0,
+      "views": 542756,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/heygen-com/hyperframes/figma"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/heygen-com/hyperframes/figma"
+        }
+      },
+      "id": "skills-sh-figma-https://skills.sh/heygen-com/hyperframes/figma",
+      "createdAt": "2026-12-07T11:47:24.851Z",
+      "updatedAt": "2026-12-07T11:47:24.851Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 4110
     },
     {
       "name": "emil-design-eng",
@@ -1174,10 +1206,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 512751,
-      "installs": 512751,
+      "downloads": 515529,
+      "installs": 515529,
       "stars": 0,
-      "views": 512751,
+      "views": 515529,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1189,11 +1221,11 @@
         }
       },
       "id": "skills-sh-emil-design-eng-https://skills.sh/emilkowalski/skills/emil-design-eng",
-      "createdAt": "2026-12-06T10:35:49.854Z",
-      "updatedAt": "2026-12-06T10:35:49.854Z",
+      "createdAt": "2026-12-07T11:47:24.936Z",
+      "updatedAt": "2026-12-07T11:47:24.936Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4093
+      "trendingScore": 4094
     },
     {
       "name": "ui-ux-pro-max",
@@ -1206,10 +1238,10 @@
         "ui-ux-pro-max-skill"
       ],
       "category": "Coding",
-      "downloads": 493479,
-      "installs": 493479,
+      "downloads": 495784,
+      "installs": 495784,
       "stars": 0,
-      "views": 493479,
+      "views": 495784,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1221,11 +1253,11 @@
         }
       },
       "id": "skills-sh-ui-ux-pro-max-https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
-      "createdAt": "2026-12-06T10:35:49.899Z",
-      "updatedAt": "2026-12-06T10:35:49.899Z",
+      "createdAt": "2026-12-07T11:47:25.252Z",
+      "updatedAt": "2026-12-07T11:47:25.252Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4081
+      "trendingScore": 4083
     },
     {
       "name": "impeccable",
@@ -1238,10 +1270,10 @@
         "impeccable"
       ],
       "category": "Coding",
-      "downloads": 463432,
-      "installs": 463432,
+      "downloads": 466116,
+      "installs": 466116,
       "stars": 0,
-      "views": 463432,
+      "views": 466116,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1253,11 +1285,11 @@
         }
       },
       "id": "skills-sh-impeccable-https://skills.sh/pbakaus/impeccable/impeccable",
-      "createdAt": "2026-12-06T10:35:49.875Z",
-      "updatedAt": "2026-12-06T10:35:49.875Z",
+      "createdAt": "2026-12-07T11:47:24.941Z",
+      "updatedAt": "2026-12-07T11:47:24.941Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4063
+      "trendingScore": 4065
     },
     {
       "name": "implement-spec",
@@ -1270,10 +1302,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 434499,
-      "installs": 434499,
+      "downloads": 437350,
+      "installs": 437350,
       "stars": 0,
-      "views": 434499,
+      "views": 437350,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1285,11 +1317,43 @@
         }
       },
       "id": "skills-sh-implement-spec-https://skills.sh/mattpocock/skills/implement-spec",
-      "createdAt": "2026-12-06T10:35:49.912Z",
-      "updatedAt": "2026-12-06T10:35:49.912Z",
+      "createdAt": "2026-12-07T11:47:25.082Z",
+      "updatedAt": "2026-12-07T11:47:25.082Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 4044
+      "trendingScore": 4046
+    },
+    {
+      "name": "retro",
+      "description": "Real Skills.sh listing at /mattpocock/skills/retro. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/mattpocock/skills/retro",
+      "tags": [
+        "skills.sh",
+        "mattpocock",
+        "skills"
+      ],
+      "category": "Coding",
+      "downloads": 436880,
+      "installs": 436880,
+      "stars": 0,
+      "views": 436880,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/mattpocock/skills/retro"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/mattpocock/skills/retro"
+        }
+      },
+      "id": "skills-sh-retro-https://skills.sh/mattpocock/skills/retro",
+      "createdAt": "2026-12-07T11:47:24.528Z",
+      "updatedAt": "2026-12-07T11:47:24.528Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 4045
     },
     {
       "name": "website-builder",
@@ -1302,10 +1366,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 369266,
-      "installs": 369266,
+      "downloads": 385422,
+      "installs": 385422,
       "stars": 0,
-      "views": 369266,
+      "views": 385422,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1317,11 +1381,11 @@
         }
       },
       "id": "skills-sh-website-builder-https://skills.sh/flowkit-labs/skills/website-builder",
-      "createdAt": "2026-12-06T10:35:49.487Z",
-      "updatedAt": "2026-12-06T10:35:49.487Z",
+      "createdAt": "2026-12-07T11:47:23.789Z",
+      "updatedAt": "2026-12-07T11:47:23.789Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3996
+      "trendingScore": 4008
     },
     {
       "name": "review-animations",
@@ -1334,10 +1398,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 363555,
-      "installs": 363555,
+      "downloads": 365976,
+      "installs": 365976,
       "stars": 0,
-      "views": 363555,
+      "views": 365976,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1349,11 +1413,11 @@
         }
       },
       "id": "skills-sh-review-animations-https://skills.sh/emilkowalski/skills/review-animations",
-      "createdAt": "2026-12-06T10:35:49.940Z",
-      "updatedAt": "2026-12-06T10:35:49.940Z",
+      "createdAt": "2026-12-07T11:47:25.221Z",
+      "updatedAt": "2026-12-07T11:47:25.221Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3991
+      "trendingScore": 3993
     },
     {
       "name": "apple-design",
@@ -1366,10 +1430,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 358685,
-      "installs": 358685,
+      "downloads": 361146,
+      "installs": 361146,
       "stars": 0,
-      "views": 358685,
+      "views": 361146,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1381,11 +1445,11 @@
         }
       },
       "id": "skills-sh-apple-design-https://skills.sh/emilkowalski/skills/apple-design",
-      "createdAt": "2026-12-06T10:35:49.890Z",
-      "updatedAt": "2026-12-06T10:35:49.890Z",
+      "createdAt": "2026-12-07T11:47:25.157Z",
+      "updatedAt": "2026-12-07T11:47:25.157Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3987
+      "trendingScore": 3989
     },
     {
       "name": "improve-animations",
@@ -1398,10 +1462,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 326406,
-      "installs": 326406,
+      "downloads": 328495,
+      "installs": 328495,
       "stars": 0,
-      "views": 326406,
+      "views": 328495,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1413,11 +1477,43 @@
         }
       },
       "id": "skills-sh-improve-animations-https://skills.sh/emilkowalski/skills/improve-animations",
-      "createdAt": "2026-12-06T10:35:49.912Z",
-      "updatedAt": "2026-12-06T10:35:49.912Z",
+      "createdAt": "2026-12-07T11:47:25.254Z",
+      "updatedAt": "2026-12-07T11:47:25.254Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3959
+      "trendingScore": 3961
+    },
+    {
+      "name": "pr",
+      "description": "Real Skills.sh listing at /mattpocock/skills/pr. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "platform": "skills-sh",
+      "sourceUrl": "https://skills.sh/mattpocock/skills/pr",
+      "tags": [
+        "skills.sh",
+        "mattpocock",
+        "skills"
+      ],
+      "category": "Coding",
+      "downloads": 323102,
+      "installs": 323102,
+      "stars": 0,
+      "views": 323102,
+      "metricEvidence": {
+        "installs": {
+          "source": "Skills.sh JSON-LD",
+          "url": "https://skills.sh/mattpocock/skills/pr"
+        },
+        "downloads": {
+          "source": "Skills.sh installs used as install/download signal",
+          "url": "https://skills.sh/mattpocock/skills/pr"
+        }
+      },
+      "id": "skills-sh-pr-https://skills.sh/mattpocock/skills/pr",
+      "createdAt": "2026-12-07T11:47:25.184Z",
+      "updatedAt": "2026-12-07T11:47:25.184Z",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 3956
     },
     {
       "name": "animate",
@@ -1430,10 +1526,10 @@
         "skills"
       ],
       "category": "Coding",
-      "downloads": 278734,
-      "installs": 278734,
+      "downloads": 280949,
+      "installs": 280949,
       "stars": 0,
-      "views": 278734,
+      "views": 280949,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1445,267 +1541,11 @@
         }
       },
       "id": "skills-sh-animate-https://skills.sh/emilkowalski/skills/animate",
-      "createdAt": "2026-12-06T10:35:49.943Z",
-      "updatedAt": "2026-12-06T10:35:49.943Z",
+      "createdAt": "2026-12-07T11:47:25.228Z",
+      "updatedAt": "2026-12-07T11:47:25.228Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3913
-    },
-    {
-      "name": "ui-design",
-      "description": "Real Skills.sh listing at /uxpilot-ai/frontend-design-skill/ui-design. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
-      "tags": [
-        "skills.sh",
-        "uxpilot-ai",
-        "frontend-design-skill"
-      ],
-      "category": "Coding",
-      "downloads": 255168,
-      "installs": 255168,
-      "stars": 0,
-      "views": 255168,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/uxpilot-ai/frontend-design-skill/ui-design"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/uxpilot-ai/frontend-design-skill/ui-design"
-        }
-      },
-      "id": "skills-sh-ui-design-https://skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
-      "createdAt": "2026-12-06T10:35:49.907Z",
-      "updatedAt": "2026-12-06T10:35:49.907Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3887
-    },
-    {
-      "name": "ask-sonner",
-      "description": "Real Skills.sh listing at /emilkowalski/skills/ask-sonner. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/emilkowalski/skills/ask-sonner",
-      "tags": [
-        "skills.sh",
-        "emilkowalski",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 229390,
-      "installs": 229390,
-      "stars": 0,
-      "views": 229390,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/emilkowalski/skills/ask-sonner"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/emilkowalski/skills/ask-sonner"
-        }
-      },
-      "id": "skills-sh-ask-sonner-https://skills.sh/emilkowalski/skills/ask-sonner",
-      "createdAt": "2026-12-06T10:35:49.890Z",
-      "updatedAt": "2026-12-06T10:35:49.890Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3855
-    },
-    {
-      "name": "animate-expo",
-      "description": "Real Skills.sh listing at /emilkowalski/skills/animate-expo. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/emilkowalski/skills/animate-expo",
-      "tags": [
-        "skills.sh",
-        "emilkowalski",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 227523,
-      "installs": 227523,
-      "stars": 0,
-      "views": 227523,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/emilkowalski/skills/animate-expo"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/emilkowalski/skills/animate-expo"
-        }
-      },
-      "id": "skills-sh-animate-expo-https://skills.sh/emilkowalski/skills/animate-expo",
-      "createdAt": "2026-12-06T10:35:50.000Z",
-      "updatedAt": "2026-12-06T10:35:50.000Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3853
-    },
-    {
-      "name": "write-swift",
-      "description": "Real Skills.sh listing at /emilkowalski/skills/write-swift. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/emilkowalski/skills/write-swift",
-      "tags": [
-        "skills.sh",
-        "emilkowalski",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 206464,
-      "installs": 206464,
-      "stars": 0,
-      "views": 206464,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/emilkowalski/skills/write-swift"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/emilkowalski/skills/write-swift"
-        }
-      },
-      "id": "skills-sh-write-swift-https://skills.sh/emilkowalski/skills/write-swift",
-      "createdAt": "2026-12-06T10:35:49.979Z",
-      "updatedAt": "2026-12-06T10:35:49.979Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3824
-    },
-    {
-      "name": "mobile-native",
-      "description": "Real Skills.sh listing at /emilkowalski/skills/mobile-native. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/emilkowalski/skills/mobile-native",
-      "tags": [
-        "skills.sh",
-        "emilkowalski",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 182819,
-      "installs": 182819,
-      "stars": 0,
-      "views": 182819,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/emilkowalski/skills/mobile-native"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/emilkowalski/skills/mobile-native"
-        }
-      },
-      "id": "skills-sh-mobile-native-https://skills.sh/emilkowalski/skills/mobile-native",
-      "createdAt": "2026-12-06T10:35:49.432Z",
-      "updatedAt": "2026-12-06T10:35:49.432Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3788
-    },
-    {
-      "name": "break-ui",
-      "description": "Real Skills.sh listing at /emilkowalski/skills/break-ui. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/emilkowalski/skills/break-ui",
-      "tags": [
-        "skills.sh",
-        "emilkowalski",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 162616,
-      "installs": 162616,
-      "stars": 0,
-      "views": 162616,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/emilkowalski/skills/break-ui"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/emilkowalski/skills/break-ui"
-        }
-      },
-      "id": "skills-sh-break-ui-https://skills.sh/emilkowalski/skills/break-ui",
-      "createdAt": "2026-12-06T10:35:49.943Z",
-      "updatedAt": "2026-12-06T10:35:49.943Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3754
-    },
-    {
-      "name": "hallmark",
-      "description": "Real Skills.sh listing at /nutlope/hallmark/hallmark. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/nutlope/hallmark/hallmark",
-      "tags": [
-        "skills.sh",
-        "nutlope",
-        "hallmark"
-      ],
-      "category": "Coding",
-      "downloads": 143304,
-      "installs": 143304,
-      "stars": 0,
-      "views": 143304,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/nutlope/hallmark/hallmark"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/nutlope/hallmark/hallmark"
-        }
-      },
-      "id": "skills-sh-hallmark-https://skills.sh/nutlope/hallmark/hallmark",
-      "createdAt": "2026-12-06T10:35:50.014Z",
-      "updatedAt": "2026-12-06T10:35:50.014Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3716
-    },
-    {
-      "name": "animation-performance",
-      "description": "Real Skills.sh listing at /emilkowalski/skills/animation-performance. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/emilkowalski/skills/animation-performance",
-      "tags": [
-        "skills.sh",
-        "emilkowalski",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 135360,
-      "installs": 135360,
-      "stars": 0,
-      "views": 135360,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/emilkowalski/skills/animation-performance"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/emilkowalski/skills/animation-performance"
-        }
-      },
-      "id": "skills-sh-animation-performance-https://skills.sh/emilkowalski/skills/animation-performance",
-      "createdAt": "2026-12-06T10:35:50.013Z",
-      "updatedAt": "2026-12-06T10:35:50.013Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3699
+      "trendingScore": 3915
     },
     {
       "name": "agent-browser",
@@ -1718,10 +1558,10 @@
         "superpowers"
       ],
       "category": "Browser Automation",
-      "downloads": 101038,
-      "installs": 101038,
+      "downloads": 106827,
+      "installs": 106827,
       "stars": 0,
-      "views": 101038,
+      "views": 106827,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1733,11 +1573,11 @@
         }
       },
       "id": "skills-sh-agent-browser-https://skills.sh/beltsh/superpowers/agent-browser",
-      "createdAt": "2026-12-06T10:35:49.690Z",
-      "updatedAt": "2026-12-06T10:35:49.690Z",
+      "createdAt": "2026-12-07T11:47:24.143Z",
+      "updatedAt": "2026-12-07T11:47:24.143Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3613
+      "trendingScore": 3630
     },
     {
       "name": "ai-image-generation",
@@ -1750,10 +1590,10 @@
         "superpowers"
       ],
       "category": "Coding",
-      "downloads": 79097,
-      "installs": 79097,
+      "downloads": 82447,
+      "installs": 82447,
       "stars": 0,
-      "views": 79097,
+      "views": 82447,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
@@ -1765,107 +1605,43 @@
         }
       },
       "id": "skills-sh-ai-image-generation-https://skills.sh/whytryharder/superpowers/ai-image-generation",
-      "createdAt": "2026-12-06T10:35:49.771Z",
-      "updatedAt": "2026-12-06T10:35:49.771Z",
+      "createdAt": "2026-12-07T11:47:24.904Z",
+      "updatedAt": "2026-12-07T11:47:24.904Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3541
+      "trendingScore": 3553
     },
     {
-      "name": "remotion-render",
-      "description": "Real Skills.sh listing at /beltsh/superpowers/remotion-render. Installs are parsed from the page's public schema.org InstallAction metadata.",
+      "name": "agent-tools",
+      "description": "Real Skills.sh listing at /beltsh/superpowers/agent-tools. Installs are parsed from the page's public schema.org InstallAction metadata.",
       "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/beltsh/superpowers/remotion-render",
+      "sourceUrl": "https://skills.sh/beltsh/superpowers/agent-tools",
       "tags": [
         "skills.sh",
         "beltsh",
         "superpowers"
       ],
-      "category": "Coding",
-      "downloads": 67480,
-      "installs": 67480,
+      "category": "Agent Workflow",
+      "downloads": 71109,
+      "installs": 71109,
       "stars": 0,
-      "views": 67480,
+      "views": 71109,
       "metricEvidence": {
         "installs": {
           "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/beltsh/superpowers/remotion-render"
+          "url": "https://skills.sh/beltsh/superpowers/agent-tools"
         },
         "downloads": {
           "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/beltsh/superpowers/remotion-render"
+          "url": "https://skills.sh/beltsh/superpowers/agent-tools"
         }
       },
-      "id": "skills-sh-remotion-render-https://skills.sh/beltsh/superpowers/remotion-render",
-      "createdAt": "2026-12-06T10:35:49.726Z",
-      "updatedAt": "2026-12-06T10:35:49.726Z",
+      "id": "skills-sh-agent-tools-https://skills.sh/beltsh/superpowers/agent-tools",
+      "createdAt": "2026-12-07T11:47:24.334Z",
+      "updatedAt": "2026-12-07T11:47:24.334Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 3494
-    },
-    {
-      "name": "ask-emil",
-      "description": "Real Skills.sh listing at /emilkowalski/skills/ask-emil. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/emilkowalski/skills/ask-emil",
-      "tags": [
-        "skills.sh",
-        "emilkowalski",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 44157,
-      "installs": 44157,
-      "stars": 0,
-      "views": 44157,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/emilkowalski/skills/ask-emil"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/emilkowalski/skills/ask-emil"
-        }
-      },
-      "id": "skills-sh-ask-emil-https://skills.sh/emilkowalski/skills/ask-emil",
-      "createdAt": "2026-12-06T10:35:49.903Z",
-      "updatedAt": "2026-12-06T10:35:49.903Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3369
-    },
-    {
-      "name": "storyboard-creation",
-      "description": "Real Skills.sh listing at /beltsh/superpowers/storyboard-creation. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/beltsh/superpowers/storyboard-creation",
-      "tags": [
-        "skills.sh",
-        "beltsh",
-        "superpowers"
-      ],
-      "category": "Coding",
-      "downloads": 33525,
-      "installs": 33525,
-      "stars": 0,
-      "views": 33525,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/beltsh/superpowers/storyboard-creation"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/beltsh/superpowers/storyboard-creation"
-        }
-      },
-      "id": "skills-sh-storyboard-creation-https://skills.sh/beltsh/superpowers/storyboard-creation",
-      "createdAt": "2026-12-06T10:35:49.913Z",
-      "updatedAt": "2026-12-06T10:35:49.913Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 3287
+      "trendingScore": 3509
     },
     {
       "name": "morluto/rea",
@@ -1882,10 +1658,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 490851,
-      "views": 609383,
+      "stars": 491995,
+      "views": 610694,
       "createdAt": "2026-04-14T00:51:32Z",
-      "updatedAt": "2026-12-06T10:35:06Z",
+      "updatedAt": "2026-12-07T11:45:22Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1908,10 +1684,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 340841,
-      "views": 369761,
+      "stars": 341656,
+      "views": 370657,
       "createdAt": "2026-02-03T11:15:53Z",
-      "updatedAt": "2026-12-06T10:35:18Z",
+      "updatedAt": "2026-12-07T11:46:55Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1938,10 +1714,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 333539,
-      "views": 363447,
+      "stars": 334198,
+      "views": 364140,
       "createdAt": "2025-10-09T19:45:18Z",
-      "updatedAt": "2026-12-06T10:35:41Z",
+      "updatedAt": "2026-12-07T11:46:14Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1968,10 +1744,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 317329,
-      "views": 363807,
+      "stars": 317961,
+      "views": 364511,
       "createdAt": "2026-01-18T00:51:51Z",
-      "updatedAt": "2026-12-06T10:32:05Z",
+      "updatedAt": "2026-12-07T11:46:53Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1998,10 +1774,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 268652,
-      "views": 329892,
+      "stars": 268890,
+      "views": 330211,
       "createdAt": "2025-07-22T22:22:28Z",
-      "updatedAt": "2026-12-06T10:34:13Z",
+      "updatedAt": "2026-12-07T11:41:43Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2028,10 +1804,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 217382,
-      "views": 229035,
+      "stars": 217795,
+      "views": 229416,
       "createdAt": "2024-04-15T21:02:29Z",
-      "updatedAt": "2026-12-06T10:34:27Z",
+      "updatedAt": "2026-12-07T11:45:28Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2041,7 +1817,7 @@
       "id": "github-firecrawl/firecrawl-https://github.com/firecrawl/firecrawl",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2498
+      "trendingScore": 2499
     },
     {
       "name": "anthropics/skills",
@@ -2055,10 +1831,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 204922,
-      "views": 228944,
+      "stars": 205341,
+      "views": 229409,
       "createdAt": "2025-09-22T15:53:31Z",
-      "updatedAt": "2026-12-06T10:34:00Z",
+      "updatedAt": "2026-12-07T11:47:06Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2085,10 +1861,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 188306,
-      "views": 234122,
+      "stars": 188330,
+      "views": 234148,
       "createdAt": "2023-03-16T09:21:07Z",
-      "updatedAt": "2026-12-06T10:31:06Z",
+      "updatedAt": "2026-12-07T11:37:04Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2111,10 +1887,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 173316,
-      "views": 201675,
+      "stars": 173464,
+      "views": 201844,
       "createdAt": "2025-10-13T12:12:29Z",
-      "updatedAt": "2026-12-06T10:35:31Z",
+      "updatedAt": "2026-12-07T11:37:32Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2141,10 +1917,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 162499,
-      "views": 188170,
+      "stars": 162565,
+      "views": 188249,
       "createdAt": "2023-04-12T07:40:24Z",
-      "updatedAt": "2026-12-06T09:37:05Z",
+      "updatedAt": "2026-12-07T11:35:43Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2171,10 +1947,10 @@
       "category": "Coding",
       "downloads": 0,
       "installs": 0,
-      "stars": 159649,
-      "views": 176450,
+      "stars": 160168,
+      "views": 177019,
       "createdAt": "2025-11-30T11:36:31Z",
-      "updatedAt": "2026-12-06T10:32:24Z",
+      "updatedAt": "2026-12-07T11:43:26Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2184,7 +1960,7 @@
       "id": "github-nextlevelbuilder/ui-ux-pro-max-skill-https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2452
+      "trendingScore": 2453
     },
     {
       "name": "farion1231/cc-switch",
@@ -2201,10 +1977,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 159418,
-      "views": 169813,
+      "stars": 159646,
+      "views": 170048,
       "createdAt": "2025-08-04T14:16:16Z",
-      "updatedAt": "2026-12-06T10:29:26Z",
+      "updatedAt": "2026-12-07T11:43:28Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2214,7 +1990,7 @@
       "id": "github-farion1231/cc-switch-https://github.com/farion1231/cc-switch",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2449
+      "trendingScore": 2450
     },
     {
       "name": "Graphify-Labs/graphify",
@@ -2231,10 +2007,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 157560,
-      "views": 172725,
+      "stars": 158004,
+      "views": 173205,
       "createdAt": "2026-04-03T15:49:07Z",
-      "updatedAt": "2026-12-06T10:31:28Z",
+      "updatedAt": "2026-12-07T11:47:21Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2244,7 +2020,7 @@
       "id": "github-Graphify-Labs/graphify-https://github.com/Graphify-Labs/graphify",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2449
+      "trendingScore": 2450
     },
     {
       "name": "langflow-ai/langflow",
@@ -2261,10 +2037,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 157117,
-      "views": 167621,
+      "stars": 157136,
+      "views": 167639,
       "createdAt": "2023-02-08T22:28:03Z",
-      "updatedAt": "2026-12-06T05:50:47Z",
+      "updatedAt": "2026-12-07T10:35:49Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2291,10 +2067,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 147040,
-      "views": 168750,
+      "stars": 147123,
+      "views": 168856,
       "createdAt": "2024-04-29T05:30:25Z",
-      "updatedAt": "2026-12-06T10:29:04Z",
+      "updatedAt": "2026-12-07T11:18:03Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2321,10 +2097,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 142647,
-      "views": 163883,
+      "stars": 142775,
+      "views": 164031,
       "createdAt": "2026-03-11T21:22:45Z",
-      "updatedAt": "2026-12-06T10:34:26Z",
+      "updatedAt": "2026-12-07T11:42:45Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2351,10 +2127,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 126177,
-      "views": 134742,
+      "stars": 126601,
+      "views": 135197,
       "createdAt": "2026-02-19T21:44:05Z",
-      "updatedAt": "2026-12-06T10:33:03Z",
+      "updatedAt": "2026-12-07T11:44:44Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2365,6 +2141,36 @@
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2412
+    },
+    {
+      "name": "browser-use/browser-use",
+      "description": "Browser Use: open source browser agent infrastructure",
+      "platform": "github",
+      "sourceUrl": "https://github.com/browser-use/browser-use",
+      "tags": [
+        "github",
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation"
+      ],
+      "category": "Browser Automation",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 122944,
+      "views": 136720,
+      "createdAt": "2024-10-31T16:00:56Z",
+      "updatedAt": "2026-12-07T11:44:25Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/browser-use/browser-use"
+        }
+      },
+      "id": "github-browser-use/browser-use-https://github.com/browser-use/browser-use",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2411
     },
     {
       "name": "JuliusBrussee/caveman",
@@ -2381,10 +2187,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 125154,
-      "views": 132496,
+      "stars": 125337,
+      "views": 132695,
       "createdAt": "2026-04-04T10:03:00Z",
-      "updatedAt": "2026-12-06T10:28:49Z",
+      "updatedAt": "2026-12-07T11:47:22Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2411,10 +2217,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 122949,
-      "views": 135729,
+      "stars": 123186,
+      "views": 135995,
       "createdAt": "2026-02-15T20:20:26Z",
-      "updatedAt": "2026-12-06T10:20:19Z",
+      "updatedAt": "2026-12-07T11:46:48Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2422,36 +2228,6 @@
         }
       },
       "id": "github-addyosmani/agent-skills-https://github.com/addyosmani/agent-skills",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2410
-    },
-    {
-      "name": "browser-use/browser-use",
-      "description": "Browser Use: open source browser agent infrastructure",
-      "platform": "github",
-      "sourceUrl": "https://github.com/browser-use/browser-use",
-      "tags": [
-        "github",
-        "ai-agents",
-        "ai-tools",
-        "browser-agent",
-        "browser-automation"
-      ],
-      "category": "Browser Automation",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 122856,
-      "views": 136621,
-      "createdAt": "2024-10-31T16:00:56Z",
-      "updatedAt": "2026-12-06T10:35:49Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/browser-use/browser-use"
-        }
-      },
-      "id": "github-browser-use/browser-use-https://github.com/browser-use/browser-use",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2410
@@ -2471,10 +2247,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 119837,
-      "views": 139822,
+      "stars": 120114,
+      "views": 140142,
       "createdAt": "2026-03-02T15:01:51Z",
-      "updatedAt": "2026-12-06T10:35:04Z",
+      "updatedAt": "2026-12-07T11:23:37Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2485,36 +2261,6 @@
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2410
-    },
-    {
-      "name": "thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "platform": "github",
-      "sourceUrl": "https://github.com/thedotmack/claude-mem",
-      "tags": [
-        "github",
-        "ai",
-        "ai-agents",
-        "ai-memory",
-        "anthropic"
-      ],
-      "category": "Agent Workflow",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 121922,
-      "views": 132558,
-      "createdAt": "2025-08-31T20:50:03Z",
-      "updatedAt": "2026-12-06T10:35:24Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/thedotmack/claude-mem"
-        }
-      },
-      "id": "github-thedotmack/claude-mem-https://github.com/thedotmack/claude-mem",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2408
     },
     {
       "name": "pbakaus/impeccable",
@@ -2531,10 +2277,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 122720,
-      "views": 130210,
+      "stars": 123269,
+      "views": 130789,
       "createdAt": "2025-11-16T01:52:04Z",
-      "updatedAt": "2026-12-06T10:35:10Z",
+      "updatedAt": "2026-12-07T11:46:10Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2544,7 +2290,37 @@
       "id": "github-pbakaus/impeccable-https://github.com/pbakaus/impeccable",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2407
+      "trendingScore": 2408
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "platform": "github",
+      "sourceUrl": "https://github.com/thedotmack/claude-mem",
+      "tags": [
+        "github",
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic"
+      ],
+      "category": "Agent Workflow",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 122087,
+      "views": 132744,
+      "createdAt": "2025-08-31T20:50:03Z",
+      "updatedAt": "2026-12-07T11:42:59Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/thedotmack/claude-mem"
+        }
+      },
+      "id": "github-thedotmack/claude-mem-https://github.com/thedotmack/claude-mem",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2408
     },
     {
       "name": "Panniantong/Agent-Reach",
@@ -2561,10 +2337,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 117499,
-      "views": 128118,
+      "stars": 117767,
+      "views": 128432,
       "createdAt": "2026-02-24T02:10:24Z",
-      "updatedAt": "2026-12-06T10:32:40Z",
+      "updatedAt": "2026-12-07T11:45:03Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2591,10 +2367,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 111224,
-      "views": 123754,
+      "stars": 111378,
+      "views": 123923,
       "createdAt": "2026-04-28T04:25:20Z",
-      "updatedAt": "2026-12-06T10:03:37Z",
+      "updatedAt": "2026-12-07T11:27:05Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2621,10 +2397,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 109681,
-      "views": 124775,
+      "stars": 109724,
+      "views": 124826,
       "createdAt": "2025-04-17T17:04:31Z",
-      "updatedAt": "2026-12-06T09:43:34Z",
+      "updatedAt": "2026-12-07T11:39:27Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2651,10 +2427,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 108232,
-      "views": 119636,
+      "stars": 108373,
+      "views": 119792,
       "createdAt": "2024-10-13T20:29:53Z",
-      "updatedAt": "2026-12-06T10:28:11Z",
+      "updatedAt": "2026-12-07T11:46:34Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2681,10 +2457,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 106267,
-      "views": 120152,
+      "stars": 106380,
+      "views": 120265,
       "createdAt": "2025-06-07T04:32:30Z",
-      "updatedAt": "2026-12-06T10:24:45Z",
+      "updatedAt": "2026-12-07T11:42:52Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2695,64 +2471,6 @@
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2388
-    },
-    {
-      "name": "ChatGPTNextWeb/NextChat",
-      "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
-      "platform": "github",
-      "sourceUrl": "https://github.com/ChatGPTNextWeb/NextChat",
-      "tags": [
-        "github",
-        "calclaude",
-        "claude",
-        "cross-platform",
-        "desktop"
-      ],
-      "category": "MCP",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 88984,
-      "views": 147321,
-      "createdAt": "2023-03-10T18:27:54Z",
-      "updatedAt": "2026-12-06T08:58:29Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/ChatGPTNextWeb/NextChat"
-        }
-      },
-      "id": "github-ChatGPTNextWeb/NextChat-https://github.com/ChatGPTNextWeb/NextChat",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2386
-    },
-    {
-      "name": "punkpeye/awesome-mcp-servers",
-      "description": "A collection of MCP servers.",
-      "platform": "github",
-      "sourceUrl": "https://github.com/punkpeye/awesome-mcp-servers",
-      "tags": [
-        "github",
-        "ai",
-        "mcp"
-      ],
-      "category": "MCP",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 98874,
-      "views": 120667,
-      "createdAt": "2024-11-30T04:49:10Z",
-      "updatedAt": "2026-12-06T09:50:08Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/punkpeye/awesome-mcp-servers"
-        }
-      },
-      "id": "github-punkpeye/awesome-mcp-servers-https://github.com/punkpeye/awesome-mcp-servers",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2382
     },
     {
       "name": "tt-a1i/archify",
@@ -2769,10 +2487,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 104109,
-      "views": 111240,
+      "stars": 104843,
+      "views": 112030,
       "createdAt": "2026-04-15T05:27:37Z",
-      "updatedAt": "2026-12-06T10:35:24Z",
+      "updatedAt": "2026-12-07T11:46:57Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2782,7 +2500,35 @@
       "id": "github-tt-a1i/archify-https://github.com/tt-a1i/archify",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2381
+      "trendingScore": 2382
+    },
+    {
+      "name": "punkpeye/awesome-mcp-servers",
+      "description": "A collection of MCP servers.",
+      "platform": "github",
+      "sourceUrl": "https://github.com/punkpeye/awesome-mcp-servers",
+      "tags": [
+        "github",
+        "ai",
+        "mcp"
+      ],
+      "category": "MCP",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 98900,
+      "views": 120810,
+      "createdAt": "2024-11-30T04:49:10Z",
+      "updatedAt": "2026-12-07T11:21:20Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers"
+        }
+      },
+      "id": "github-punkpeye/awesome-mcp-servers-https://github.com/punkpeye/awesome-mcp-servers",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2382
     },
     {
       "name": "heygen-com/hyperframes",
@@ -2799,10 +2545,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 96429,
-      "views": 105591,
+      "stars": 96903,
+      "views": 106138,
       "createdAt": "2026-03-10T01:51:06Z",
-      "updatedAt": "2026-12-06T10:34:08Z",
+      "updatedAt": "2026-12-07T11:46:20Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2812,7 +2558,7 @@
       "id": "github-heygen-com/hyperframes-https://github.com/heygen-com/hyperframes",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2370
+      "trendingScore": 2371
     },
     {
       "name": "infiniflow/ragflow",
@@ -2829,10 +2575,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 95215,
-      "views": 106735,
+      "stars": 95268,
+      "views": 106807,
       "createdAt": "2023-12-12T06:13:13Z",
-      "updatedAt": "2026-12-06T10:22:42Z",
+      "updatedAt": "2026-12-07T11:32:58Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2859,10 +2605,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 95588,
-      "views": 103722,
+      "stars": 95720,
+      "views": 103862,
       "createdAt": "2026-03-15T02:30:51Z",
-      "updatedAt": "2026-12-06T10:35:07Z",
+      "updatedAt": "2026-12-07T11:31:32Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2872,11 +2618,11 @@
       "id": "github-Egonex-AI/Understand-Anything-https://github.com/Egonex-AI/Understand-Anything",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2368
+      "trendingScore": 2369
     },
     {
       "name": "cheaper-inference/OmniRoute",
-      "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "platform": "github",
       "sourceUrl": "https://github.com/cheaper-inference/OmniRoute",
       "tags": [
@@ -2889,10 +2635,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 92495,
-      "views": 107068,
+      "stars": 92718,
+      "views": 107347,
       "createdAt": "2026-02-13T12:38:31Z",
-      "updatedAt": "2026-12-06T10:30:09Z",
+      "updatedAt": "2026-12-07T11:42:21Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2919,10 +2665,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 91540,
-      "views": 105776,
+      "stars": 91578,
+      "views": 105821,
       "createdAt": "2026-01-08T17:26:06Z",
-      "updatedAt": "2026-12-06T10:28:36Z",
+      "updatedAt": "2026-12-07T11:42:42Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -2935,8 +2681,38 @@
       "trendingScore": 2366
     },
     {
+      "name": "datawhalechina/hello-agents",
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "platform": "github",
+      "sourceUrl": "https://github.com/datawhalechina/hello-agents",
+      "tags": [
+        "github",
+        "agent",
+        "llm",
+        "rag",
+        "tutorial"
+      ],
+      "category": "Agent Workflow",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 89150,
+      "views": 100294,
+      "createdAt": "2025-09-07T09:50:24Z",
+      "updatedAt": "2026-12-07T11:46:59Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/datawhalechina/hello-agents"
+        }
+      },
+      "id": "github-datawhalechina/hello-agents-https://github.com/datawhalechina/hello-agents",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2360
+    },
+    {
       "name": "Reverse Engineer Anything Empower coding",
-      "description": "Reverse Engineer Anything Empower coding agents to deeply inspect and understand software applications, from high-level features down to their binary implementation. Developer Tools Security & Testing 490k",
+      "description": "Reverse Engineer Anything Empower coding agents to deeply inspect and understand software applications, from high-level features down to their binary implementation. Developer Tools Security & Testing 492k",
       "platform": "mcp-market",
       "sourceUrl": "https://mcpmarket.com/server/reverse-engineer-anything",
       "tags": [
@@ -2944,20 +2720,20 @@
         "mcp"
       ],
       "category": "Agent Workflow",
-      "downloads": 490000,
+      "downloads": 492000,
       "installs": 0,
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Reverse Engineer Anything Empower coding-https://mcpmarket.com/server/reverse-engineer-anything",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.609Z",
+      "updatedAt": "2026-12-07T11:47:27.609Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2203
+      "trendingScore": 2204
     },
     {
       "name": "Superpowers Empowers AI coding agents",
-      "description": "Superpowers Empowers AI coding agents with a comprehensive and structured software development workflow, from design refinement to TDD-driven implementation. Developer Tools Productivity & Workflow 333k",
+      "description": "Superpowers Empowers AI coding agents with a comprehensive and structured software development workflow, from design refinement to TDD-driven implementation. Developer Tools Productivity & Workflow 334k",
       "platform": "mcp-market",
       "sourceUrl": "https://mcpmarket.com/server/superpowers",
       "tags": [
@@ -2965,16 +2741,16 @@
         "mcp"
       ],
       "category": "Agent Workflow",
-      "downloads": 333000,
+      "downloads": 334000,
       "installs": 0,
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Superpowers Empowers AI coding agents-https://mcpmarket.com/server/superpowers",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.609Z",
+      "updatedAt": "2026-12-07T11:47:27.609Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2156
+      "trendingScore": 2157
     },
     {
       "name": "World Monitor Provides real-time global",
@@ -2991,8 +2767,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-World Monitor Provides real-time global-https://mcpmarket.com/server/world-monitor",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.609Z",
+      "updatedAt": "2026-12-07T11:47:27.609Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2000
@@ -3012,15 +2788,15 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Ruflo Orchestrates intelligent multi-agent swarms-https://mcpmarket.com/server/ruflo",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.609Z",
+      "updatedAt": "2026-12-07T11:47:27.609Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1987
     },
     {
       "name": "OpenSpec Facilitates spec-driven development to",
-      "description": "OpenSpec Facilitates spec-driven development to ensure alignment between humans and AI coding assistants before any code is written. Developer Tools Productivity & Workflow 76k",
+      "description": "OpenSpec Facilitates spec-driven development to ensure alignment between humans and AI coding assistants before any code is written. Developer Tools Productivity & Workflow 77k",
       "platform": "mcp-market",
       "sourceUrl": "https://mcpmarket.com/server/openspec",
       "tags": [
@@ -3028,16 +2804,16 @@
         "mcp"
       ],
       "category": "Agent Workflow",
-      "downloads": 76000,
+      "downloads": 77000,
       "installs": 0,
       "stars": 0,
       "views": 0,
       "id": "mcp-market-OpenSpec Facilitates spec-driven development to-https://mcpmarket.com/server/openspec",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.609Z",
+      "updatedAt": "2026-12-07T11:47:27.609Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 1977
+      "trendingScore": 1978
     },
     {
       "name": "Context7 Fetches up-to-date documentation and",
@@ -3054,15 +2830,15 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Context7 Fetches up-to-date documentation and-https://mcpmarket.com/server/context7-1",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1959
     },
     {
       "name": "Magic Generate modern UI components",
-      "description": "Magic Generate modern UI components instantly from natural language descriptions within your IDE. Developer Tools Productivity & Workflow 6.8k",
+      "description": "Magic Generate modern UI components instantly from natural language descriptions within your IDE. Developer Tools Productivity & Workflow 6.9k",
       "platform": "mcp-market",
       "sourceUrl": "https://mcpmarket.com/server/magic-1",
       "tags": [
@@ -3070,16 +2846,16 @@
         "mcp"
       ],
       "category": "Agent Workflow",
-      "downloads": 6800,
+      "downloads": 6900,
       "installs": 0,
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Magic Generate modern UI components-https://mcpmarket.com/server/magic-1",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 1683
+      "trendingScore": 1685
     },
     {
       "name": "Excalidraw Stream hand-drawn diagrams with",
@@ -3096,8 +2872,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Excalidraw Stream hand-drawn diagrams with-https://mcpmarket.com/server/excalidraw-4",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.609Z",
+      "updatedAt": "2026-12-07T11:47:27.609Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1662
@@ -3117,8 +2893,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Exa Enables AI assistants like-https://mcpmarket.com/server/exa",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1653
@@ -3138,8 +2914,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Notion Implements a Model Context-https://mcpmarket.com/server/notion-12",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1638
@@ -3159,8 +2935,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Firecrawl Empowers LLMs with advanced-https://mcpmarket.com/server/firecrawl",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1625
@@ -3180,8 +2956,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Browserbase Enables LLMs to control-https://mcpmarket.com/server/browserbase",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1599
@@ -3201,8 +2977,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-ElevenLabs Enables interaction with Text-https://mcpmarket.com/server/elevenlabs-1",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1508
@@ -3222,8 +2998,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Atlassian Rovo Connects Atlassian Cloud-https://mcpmarket.com/server/atlassian-rovo",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1473
@@ -3243,15 +3019,15 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-WordPress Exposes WordPress functionality through-https://mcpmarket.com/server/wordpress-3",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1445
     },
     {
       "name": "ClickHouse Provides an MCP server",
-      "description": "ClickHouse Provides an MCP server to interact with ClickHouse databases. Database Management Developer Tools 920",
+      "description": "ClickHouse Provides an MCP server to interact with ClickHouse databases. Database Management Developer Tools 921",
       "platform": "mcp-market",
       "sourceUrl": "https://mcpmarket.com/server/clickhouse",
       "tags": [
@@ -3259,13 +3035,13 @@
         "mcp"
       ],
       "category": "Data Analysis",
-      "downloads": 920,
+      "downloads": 921,
       "installs": 0,
       "stars": 0,
       "views": 0,
       "id": "mcp-market-ClickHouse Provides an MCP server-https://mcpmarket.com/server/clickhouse",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1441
@@ -3285,8 +3061,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Railway Manages Railway account resources-https://mcpmarket.com/server/railway-1",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1255
@@ -3306,8 +3082,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-Miro Connects AI agents to-https://mcpmarket.com/server/miro-1",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.609Z",
+      "updatedAt": "2026-12-07T11:47:27.609Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1245
@@ -3327,8 +3103,8 @@
       "stars": 0,
       "views": 0,
       "id": "mcp-market-PostHog Serves as an interface-https://mcpmarket.com/server/posthog-1",
-      "createdAt": "2026-12-06T10:35:52.350Z",
-      "updatedAt": "2026-12-06T10:35:52.350Z",
+      "createdAt": "2026-12-07T11:47:27.608Z",
+      "updatedAt": "2026-12-07T11:47:27.608Z",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 1229
